@@ -1,0 +1,33 @@
+
+Job Title: ServiceNow Developer
+
+Overview:
+
+We are seeking a passionate and detail-oriented ServiceNow Developer to join our dynamic IT team. You will be responsible for designing, developing, and implementing ServiceNow solutions that streamline workflows, improve efficiency, and enhance user experience across the organization.
+
+Key Responsibilities:
+
+Design, configure, and customize ServiceNow applications, modules, and workflows.
+Develop and maintain integrations between ServiceNow and other enterprise systems using REST/SOAP APIs.
+Implement automation scripts, UI policies, and business rules to optimize processes.
+Collaborate with stakeholders to gather requirements and translate them into technical solutions.
+Troubleshoot, debug, and resolve ServiceNow-related issues in a timely manner.
+Maintain documentation for configurations, customizations, and processes.
+Stay updated with the latest ServiceNow releases and best practices.
+Qualifications:
+
+Bachelor’s degree in Computer Science, Information Technology, or related field.
+2–4 years of hands-on ServiceNow development experience.
+Proficiency in JavaScript, HTML, CSS, and ServiceNow scripting.
+Experience with ITSM, ITOM, or ITBM modules.
+Strong problem-solving skills and attention to detail.
+ServiceNow Certified System Administrator (CSA) or higher certification preferred.
+Nice to Have:
+
+Knowledge of Agile/Scrum methodologies.
+Experience with ServiceNow Flow Designer and IntegrationHub.
+Work Environment:
+
+Hybrid work model with flexible hours.
+Collaborative and innovation-driven culture.
+If you’d like, I can also create a more creative or niche ServiceNow Developer job description tailored for a specific industry like healthcare, finance, or gaming. Would you like me to do that?
